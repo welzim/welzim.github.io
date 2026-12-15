@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wellington Oliveira — Desenvolvedor Android (Kotlin)</title>
+<meta name="description" content="Desenvolvedor Android/Kotlin e co-fundador da PW System. Produto em produção (Playzao), infraestrutura e segurança em ambientes críticos. Nova Iguaçu, RJ — remoto.">
+<style>
+  :root{
+    --bg:#0b0f17; --card:#121a29; --card2:#0f1624; --line:#1e2a42;
+    --text:#e8eef7; --muted:#9fb0c7; --accent:#3ddc84; --accent2:#38bdf8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{padding:64px 0 40px;text-align:center}
+  header img{width:128px;height:128px;border-radius:50%;border:3px solid var(--accent);object-fit:cover}
+  h1{font-size:2.4rem;margin:18px 0 6px;letter-spacing:-.02em}
+  .role{font-size:1.15rem;color:var(--accent);font-weight:600}
+  .sub{color:var(--muted);max-width:640px;margin:14px auto 0}
+  .cta{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;border:1px solid var(--line);color:var(--text);background:var(--card)}
+  .btn.primary{background:var(--accent);color:#06281a;border-color:var(--accent)}
+  .btn:hover{text-decoration:none;filter:brightness(1.12)}
+  .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:44px 0}
+  .metric{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center}
+  .metric b{display:block;font-size:1.9rem;color:var(--accent)}
+  .metric span{color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+  section{margin:52px 0}
+  h2{font-size:1.5rem;margin-bottom:18px;border-left:4px solid var(--accent);padding-left:12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{font-size:1.15rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:7px}
+  .tag{font-size:.75rem;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+  .card .link{display:inline-block;margin-top:14px;font-weight:600}
+  .timeline{border-left:2px solid var(--line);margin-left:8px;padding-left:26px}
+  .job{position:relative;margin-bottom:30px}
+  .job::before{content:"";position:absolute;left:-34px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+  .job .when{color:var(--accent);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+  .job h3{margin:2px 0}
+  .job .where{color:var(--muted);font-size:.92rem}
+  .job p{color:var(--muted);margin-top:6px;font-size:.95rem}
+  .skills{display:flex;flex-wrap:wrap;gap:9px}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:.9rem}
+  footer{border-top:1px solid var(--line);padding:34px 0 48px;text-align:center;color:var(--muted)}
+  footer .cta{margin:0 0 18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img src="https://github.com/welzim.png" alt="Wellington Oliveira">
+  <h1>Wellington Oliveira</h1>
+  <div class="role">Desenvolvedor Android (Kotlin) · Co-fundador da PW System</div>
+  <p class="sub">Construo produtos Android em produção e trago base de infraestrutura e segurança em ambientes críticos. Nova Iguaçu, RJ — trabalho remoto para todo o Brasil.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://playzao.app.br">Ver o Playzao em produção</a>
+    <a class="btn" href="https://www.linkedin.com/in/wel-dev/">LinkedIn</a>
+    <a class="btn" href="https://github.com/welzim">GitHub</a>
+    <a class="btn" href="mailto:welzim19@gmail.com">E-mail</a>
+  </div>
+</header>
+
+<div class="metrics">
+  <div class="metric"><b>1</b><span>Produto pago em produção</span></div>
+  <div class="metric"><b>2.000+</b><span>Chamados resolvidos</span></div>
+  <div class="metric"><b>&gt;90%</b><span>SLA em ambiente crítico</span></div>
+  <div class="metric"><b>2027</b><span>Graduação em Seg. da Informação</span></div>
+</div>
+
+<section>
+  <h2>Projetos</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Playzao</h3>
+      <p>Player de música offline Hi-Fi para Android, lançado e vendido, com app bônus para Android TV. Arquitetura offline-first, equalizador de 5 bandas, letras sincronizadas, licenciamento criptográfico com HMAC-SHA256, RBAC, 2FA e trilha de auditoria. Distribuição por APK assinado com atualização OTA.</p>
+      <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Clean Architecture</span><span class="tag">Coroutines/Flow</span><span class="tag">Room</span><span class="tag">Hilt</span><span class="tag">NDK/C++</span><span class="tag">Android TV</span></div>
+      <a class="link" href="https://playzao.app.br">playzao.app.br →</a>
+    </div>
+    <div class="card">
+      <h3>ReguaMax</h3>
+      <p>Sistema de agendamento e gestão para barbearias, da PW System. Agenda, clientes, serviços e financeiro em uma experiência simples para o dono do negócio e para o cliente final.</p>
+      <div class="tags"><span class="tag">SaaS</span><span class="tag">Agendamento</span><span class="tag">PW System</span></div>
+      <a class="link" href="https://reguamax.app.br">reguamax.app.br →</a>
+    </div>
+    <div class="card">
+      <h3>Capivara EMU</h3>
+      <p>Emulador retrô para Android com múltiplos cores, save states e interface pensada para celular fraco rodar bem. Projeto público, com auditoria de licenças dos cores antes da publicação comercial.</p>
+      <div class="tags"><span class="tag">Android</span><span class="tag">C++</span><span class="tag">Emulação</span></div>
+      <a class="link" href="https://github.com/welzim">Ver no GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>Bastion-Core</h3>
+      <p>Projeto público de auditoria e descoberta de ativos de rede: inventário, hardening e automação em Python para ambientes corporativos.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Redes TCP/IP</span><span class="tag">Hardening</span><span class="tag">Segurança</span></div>
+      <a class="link" href="https://github.com/welzim">Ver no GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Trajetória</h2>
+  <div class="timeline">
+    <div class="job">
+      <div class="when">Mar/2026 — hoje</div>
+      <h3>Co-fundador e Desenvolvedor Android</h3>
+      <div class="where">PW System · Nova Iguaçu, RJ</div>
+      <p>Produto Android em produção (Playzao), do código à venda: arquitetura, build assinado, distribuição, OTA, licenciamento e suporte. Também ReguaMax e novos apps da empresa.</p>
+    </div>
+    <div class="job">
+      <div class="when">Set/2025 — hoje</div>
+      <h3>Instalador Júnior — Infraestrutura de Redes</h3>
+      <div class="where">Centauro Engenharia · alocado no Ministério Público do RJ</div>
+      <p>Infraestrutura de redes em ambiente crítico: cabeamento estruturado, suporte N1–N3, hardening de Windows e Active Directory.</p>
+    </div>
+    <div class="job">
+      <div class="when">Nov/2024 — Ago/2025</div>
+      <h3>Técnico de Manutenção Trainee — Operações de TI</h3>
+      <div class="where">IT2B Tecnologia</div>
+      <p>Atendimento, triagem e documentação de chamados com SLA acima de 90%, suporte a usuários e operações de TI.</p>
+    </div>
+    <div class="job">
+      <div class="when">Fev/2024 — Out/2024</div>
+      <h3>Técnico de Implantação de Infraestrutura</h3>
+      <div class="where">3AM Services</div>
+      <p>Implantação de infraestrutura, inventário de ativos, migração de dados e suporte em campo.</p>
+    </div>
+    <div class="job">
+      <div class="when">Fev/2026 — Dez/2027</div>
+      <h3>Tecnologia em Segurança da Informação</h3>
+      <div class="where">Cruzeiro do Sul Virtual · em andamento</div>
+      <p>Redes, sistemas operacionais, governança e defesa cibernética. Interesse em Blue Team e resposta a incidentes.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Habilidades</h2>
+  <div class="skills">
+    <span class="skill">Kotlin</span><span class="skill">Jetpack Compose</span><span class="skill">Coroutines / Flow</span>
+    <span class="skill">MVVM</span><span class="skill">Clean Architecture</span><span class="skill">Room</span>
+    <span class="skill">Hilt</span><span class="skill">WorkManager</span><span class="skill">C++ / NDK / JNI</span>
+    <span class="skill">Android TV</span><span class="skill">Python</span><span class="skill">FastAPI</span>
+    <span class="skill">PostgreSQL</span><span class="skill">APIs REST</span><span class="skill">GitHub Actions</span>
+    <span class="skill">Active Directory</span><span class="skill">Redes TCP/IP</span><span class="skill">Hardening Windows/Linux</span>
+    <span class="skill">RBAC / 2FA / Auditoria</span>
+  </div>
+</section>
+
+<footer>
+  <div class="cta">
+    <a class="btn primary" href="mailto:welzim19@gmail.com">Falar comigo</a>
+    <a class="btn" href="https://www.linkedin.com/in/wel-dev/">LinkedIn</a>
+    <a class="btn" href="https://github.com/welzim">GitHub</a>
+  </div>
+  <p>Wellington Oliveira · Nova Iguaçu, RJ · welzim19@gmail.com</p>
+  <p>Busco oportunidade Android pleno remota e tenho interesse em Segurança da Informação júnior / Blue Team.</p>
+</footer>
+
+</div>
+</body>
+</html>
